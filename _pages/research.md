@@ -4,7 +4,6 @@ title: "Research"
 permalink: /research/
 author_profile: true
 jump:
-  - ["Future directions", "future-directions"]
   - ["Observing programs", "observing-programs"]
   - ["JAGB", "jagb"]
   - ["TRGB", "trgb"]
@@ -13,16 +12,6 @@ jump:
 ---
 
 {% include base_path %}
-
-## Future directions
-
-**Standardizing the JAGB with spectroscopy.** Continuing the CHASE spectroscopic survey of carbon stars, we will determine how chemistry, carbon-star subtype and variability shape the JAGB luminosity function. The goal is to turn the JAGB into a standardized candle that extends the distance ladder beyond the reach of Cepheids, testing the Hubble tension at distances not yet probed.
-
-**Variable stars in the time-domain era.** Using PRIME and the Rubin Observatory's LSST, we will search for and characterize long-period variables and Miras, including the variability of JAGB stars themselves. This work prepares directly for the Roman Galactic Bulge Time-Domain Survey and the JASMINE astrometric mission.
-
-**Independent distance ladders with Roman.** Roman's wide field will capture entire stellar halos of nearby galaxies in a single pointing. This will let us map how the TRGB varies with contrast ratio and stellar population across complete halos, and calibrate the color dependence of the near-infrared TRGB in Roman's own filters. Together with the JAGB, these measurements will build distance ladders that are independent of Cepheids.
-
-**Open, accessible H<sub>0</sub> measurements.** Building on the CosmoVerse Data Challenge, we will develop shared datasets, blinded analysis challenges and public tools that let more of the community, including students, reproduce and test local measurements of the Hubble constant.
 
 ## Observing programs
 

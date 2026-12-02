@@ -152,7 +152,6 @@ ul.pub-list{list-style:disc}
 /* round-5 committee fixes */
 .lede3{margin:-10px 0 24px;font-size:15px;line-height:1.6;color:#dfe4ef;border-left:3px solid var(--accent);padding-left:12px}
 .leads .lead-row{display:block}
-.leads .lead-more{margin-top:4px}
 .nav-short{display:none}
 @media (max-width:760px){.nav-long{display:none}.nav-short{display:inline}}
 .theme-summary{font-size:16px;line-height:1.6;margin:0 0 14px}
