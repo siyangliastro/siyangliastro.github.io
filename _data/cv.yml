@@ -104,6 +104,10 @@ outreach:
     kind: mentoring
     note: "Alternative methods for fitting the TRGB; CosmoVerse Data Challenge."
   - date: "2026"
+    title: "Michael Tellis, undergraduate student, UC Berkeley"
+    kind: mentoring
+    note: "Physics major interested in astrophysics; Regents' and Chancellor's Scholar. Alumni mentor."
+  - date: "2026"
     title: "Dhiraj Kuniyal, PhD student, University of Delhi"
     kind: mentoring
     note: "Maximum-likelihood TRGB variants analysis."

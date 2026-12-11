@@ -16,7 +16,7 @@ lede3: "JWST TRGB and JAGB distances agree with HST Cepheids within 0.03 mag; al
 <p class="leads"><span class="leads-label">Programs I lead</span>
 <span class="lead-row"><strong>PI:</strong> <a href="{{ base_path }}/research/#observing-programs">CHASE carbon-star survey (Lick 3 m, APO 3.5 m)</a> <span class="nw">· <a href="{{ base_path }}/research/#observing-programs">HST GO-17911 (8 orbits)</a></span></span>
 <span class="lead-row"><strong>Lead organizer:</strong> CosmoVerse Data Challenge &amp; School (77 registrants, 31 countries)</span>
-<span class="lead-row"><strong>Research mentor:</strong> <a href="{{ base_path }}/teaching/#mentoring">6 students in 2026, 4 of them co-authors on CHASE I</a></span></p>
+<span class="lead-row"><strong>Research mentor:</strong> <a href="{{ base_path }}/teaching/#mentoring">7 students in 2026, 4 of them co-authors on CHASE I</a></span></p>
 
 <div class="home-cols">
 <section class="col-main">
